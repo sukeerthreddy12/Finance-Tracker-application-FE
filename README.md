@@ -4,7 +4,7 @@ React (Vite + TypeScript) web app for Finance Tracker. Users sign up/log in, vie
 
 Part of the Finance Tracker microservices app.
 
-**System map:** see [ARCHITECTURE.md in Auth](https://github.com/sukeerthreddy12/FinanceTrackerApplication/blob/main/ARCHITECTURE.md)
+**System map:** see [ARCHITECTURE.md in Auth](https://github.com/sukeerthreddy12/AuthService/blob/main/ARCHITECTURE.md)
 
 ## What this app does
 
@@ -44,5 +44,5 @@ Point this at Kong (or your ALB in front of Kong) in deployed environments. Neve
 
 ## Related repos
 
-- [Auth + Architecture](https://github.com/sukeerthreddy12/FinanceTrackerApplication)
-- [User](https://github.com/sukeerthreddy12/FinanceTrackerUserService) · [Expense](https://github.com/sukeerthreddy12/FinanceTrackerExpenseService) · [DS](https://github.com/sukeerthreddy12/FinanceTrackerDsService)
+- [Auth + Architecture](https://github.com/sukeerthreddy12/AuthService)
+- [User](https://github.com/sukeerthreddy12/UserService) · [Expense](https://github.com/sukeerthreddy12/ExpenseService) · [DS](https://github.com/sukeerthreddy12/dsService)
